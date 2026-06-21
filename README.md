@@ -2,4 +2,4 @@
 
 ## Privacy Policy
 
-[https://raiderjoey.github.io/DayTripping_Docs/privacy-policy.html](https://raiderjoey.github.io/DayTripping_Docs/privacy-policy.html)
+[https://waltcoappdev.github.io/DayTripping_Docs/privacy-policy.html](https://waltcoappdev.github.io/DayTripping_Docs/privacy-policy.html)
